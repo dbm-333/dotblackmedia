@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 50">
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d946ef"/>
+      <stop offset="100%" style="stop-color:#a855f7"/>
+    </linearGradient>
+  </defs>
+  <!-- Dot -->
+  <circle cx="12" cy="25" r="8" fill="url(#logoGrad)"/>
+  <!-- Text -->
+  <text x="28" y="32" font-family="Inter, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#ffffff">DotBlackMedia</text>
+</svg>
